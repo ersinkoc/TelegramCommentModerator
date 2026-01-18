@@ -1,0 +1,396 @@
+# Copyright (C) 2025 Telegram Comment Moderator
+# This file is distributed under the same license as the Telegram Comment Moderator package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Telegram Comment Moderator 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/your-username/telegram-comment-moderator/issues\n"
+"POT-Creation-Date: 2025-01-18T00:00:00+00:00\n"
+"PO-Revision-Date: 2025-01-18T00:00:00+00:00\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Telegram Comment Moderator\n"
+
+#: telegram-comment-moderator.php:15
+msgid "Telegram Comment Moderator"
+msgstr "Telegram Comment Moderator"
+
+#: telegram-comment-moderator.php:16
+msgid "Moderate WordPress comments directly from Telegram with approve, reject, and spam buttons."
+msgstr "Moderate WordPress comments directly from Telegram with approve, reject, and spam buttons."
+
+#. translators: Plugin Name
+#: admin/class-tcm-admin.php:20
+msgid "TCM Admin"
+msgstr "TCM Admin"
+
+#: admin/class-tcm-settings.php:10
+msgid "Telegram Comment Moderator"
+msgstr "Telegram Comment Moderator"
+
+#: admin/class-tcm-settings.php:11
+msgid "TCM Settings"
+msgstr "TCM Settings"
+
+#: admin/class-tcm-settings.php:28
+msgid "Telegram Bot Settings"
+msgstr "Telegram Bot Settings"
+
+#: admin/class-tcm-settings.php:29
+msgid "Connect your Telegram bot by entering the token from @BotFather."
+msgstr "Connect your Telegram bot by entering the token from @BotFather."
+
+#: admin/class-tcm-settings.php:36
+msgid "Bot Token"
+msgstr "Bot Token"
+
+#: admin/class-tcm-settings.php:43
+msgid "Webhook URL"
+msgstr "Webhook URL"
+
+#: admin/class-tcm-settings.php:49
+msgid "Moderators"
+msgstr "Moderators"
+
+#: admin/class-tcm-settings.php:50
+msgid "Specify which users can moderate comments. Add each moderator's Telegram Chat ID."
+msgstr "Specify which users can moderate comments. Add each moderator's Telegram Chat ID."
+
+#: admin/class-tcm-settings.php:57
+msgid "Moderator Chat IDs"
+msgstr "Moderator Chat IDs"
+
+#: admin/class-tcm-settings.php:74
+msgid "Notification Settings"
+msgstr "Notification Settings"
+
+#: admin/class-tcm-settings.php:75
+msgid "Choose which types of comments should trigger notifications."
+msgstr "Choose which types of comments should trigger notifications."
+
+#: admin/class-tcm-settings.php:82
+msgid "Notification Types"
+msgstr "Notification Types"
+
+#: admin/class-tcm-settings.php:84
+msgid "Pending comments"
+msgstr "Pending comments"
+
+#: admin/class-tcm-settings.php:85
+msgid "Spam marked comments"
+msgstr "Spam marked comments"
+
+#: admin/class-tcm-settings.php:86
+msgid "Auto-approved comments"
+msgstr "Auto-approved comments"
+
+#: admin/class-tcm-settings.php:93
+msgid "Batch Settings"
+msgstr "Batch Settings"
+
+#: admin/class-tcm-settings.php:94
+msgid "Configure batch processing for high comment volume."
+msgstr "Configure batch processing for high comment volume."
+
+#: admin/class-tcm-settings.php:101
+msgid "Batch Processing"
+msgstr "Batch Processing"
+
+#: admin/class-tm-settings.php:102
+msgid "Enable batch processing"
+msgstr "Enable batch processing"
+
+#: admin/class-tcm-settings.php:105
+msgid "Threshold value"
+msgstr "Threshold value"
+
+#: admin/class-tcm-settings.php:105
+msgid "comments"
+msgstr "comments"
+
+#: admin/class-tcm-settings.php:108
+msgid "Wait time"
+msgstr "Wait time"
+
+#: admin/class-tcm-settings.php:108
+msgid "seconds"
+msgstr "seconds"
+
+#: admin/class-tcm-settings.php:115
+msgid "Log Settings"
+msgstr "Log Settings"
+
+#: admin/class-tcm-settings.php:116
+msgid "Specify how long logs should be retained."
+msgstr "Specify how long logs should be retained."
+
+#: admin/class-tcm-settings.php:123
+msgid "Log Retention"
+msgstr "Log Retention"
+
+#: admin/class-tcm-settings.php:125
+msgid "days (0 = unlimited)"
+msgstr "days (0 = unlimited)"
+
+#: admin/class-tcm-settings.php:152
+msgid "Successful! Bot connection established: %s (@%s)"
+msgstr "Successful! Bot connection established: %s (@%s)"
+
+#: admin/class-tcm-settings.php:156
+msgid "Error! Bot token is invalid or API connection failed."
+msgstr "Error! Bot token is invalid or API connection failed."
+
+#: admin/class-tcm-settings.php:170
+msgid "Successful! Webhook configured."
+msgstr "Successful! Webhook configured."
+
+#: admin/class-tcm-settings.php:174
+msgid "Error! Failed to configure webhook: %s"
+msgstr "Error! Failed to configure webhook: %s"
+
+#: admin/class-tcm-settings.php:199
+msgid "Success! Bot connection successful"
+msgstr "Success! Bot connection successful"
+
+#: admin/class-tcm-settings.php:199
+msgid "Bot name"
+msgstr "Bot name"
+
+#: admin/class-tcm-settings.php:202
+msgid "Bot token required"
+msgstr "Bot token required"
+
+#: admin/class-tcm-settings.php:202
+msgid "Bot token is invalid"
+msgstr "Bot token is invalid"
+
+#: admin/class-tcm-settings.php:208
+msgid "To create a new bot, contact <a href=\"%s\" target=\"_blank\">@BotFather</a>."
+msgstr "To create a new bot, contact <a href=\"%s\" target=\"_blank\">@BotFather</a>."
+
+#: admin/class-tcm-settings.php:213
+msgid "Use this URL to configure your bot's webhook."
+msgstr "Use this URL to configure your bot's webhook."
+
+#: admin/class-tm-settings.php:227
+msgid "You can find your Chat ID using the <a href=\"%s\" target=\"_blank\">@userinfobot</a> bot."
+msgstr "You can find your Chat ID using the <a href=\"%s\" target=\"_blank\">@userinfobot</a> bot."
+
+#: admin/class-tcm-dashboard-widget.php:17
+msgid "Telegram Comment Moderator Dashboard Widget"
+msgstr "Telegram Comment Moderator Dashboard Widget"
+
+#: admin/partials/dashboard-widget.php:10
+msgid "Status"
+msgstr "Status"
+
+#: admin/partials/dashboard-widget.php:10
+msgid "Active"
+msgstr "Active"
+
+#: admin/partials/dashboard-widget.php:10
+msgid "Not Configured"
+msgstr "Not Configured"
+
+#: admin/partials/dashboard-widget.php:13
+msgid "To configure the plugin, please visit the <a href=\"%s\">settings page</a>."
+msgstr "To configure the plugin, please visit the <a href=\"%s\">settings page</a>."
+
+#: admin/partials/dashboard-widget.php:21
+msgid "Pending Notifications"
+msgstr "Pending Notifications"
+
+#: admin/partials/dashboard-widget.php:23
+msgid "Sent (Today)"
+msgstr "Sent (Today)"
+
+#: admin/partials/dashboard-widget.php:27
+msgid "Approved (Today)"
+msgstr "Approved (Today)"
+
+#: admin/partials/dashboard-widget.php:31
+msgid "Rejected (Today)"
+msgstr "Rejected (Today)"
+
+#: admin/partials/dashboard-widget.php:38
+msgid "notifications waiting to be sent."
+msgstr "notifications waiting to be sent."
+
+#: admin/partials/dashboard-widget.php:40
+msgid "No pending notifications."
+msgstr "No pending notifications."
+
+#: admin/partials/settings-page.php:5
+msgid "Save Settings"
+msgstr "Save Settings"
+
+#: admin/partials/logs-page.php:5
+msgid "TCM Logs"
+msgstr "TCM Logs"
+
+#: admin/partials/logs-page.php:14
+msgid "Action"
+msgstr "Action"
+
+#: admin/partials/logs-page.php:15
+msgid "Comment ID"
+msgstr "Comment ID"
+
+#: admin/partials/logs-page.php:16
+msgid "Type"
+msgstr "Type"
+
+#: admin/partials/logs-page.php:17
+msgid "Moderator"
+msgstr "Moderator"
+
+#: admin/partials/logs-page.php:18
+msgid "Chat ID"
+msgstr "Chat ID"
+
+#: admin/partials/logs-page.php:19
+msgid "Error"
+msgstr "Error"
+
+#: admin/partials/logs-page.php:20
+msgid "Date"
+msgstr "Date"
+
+#: admin/partials/logs-page.php:29
+msgid "All"
+msgstr "All"
+
+#: admin/partials/logs-page.php:30
+msgid "Sent"
+msgstr "Sent"
+
+#: admin/partials/logs-page.php:31
+msgid "Queued"
+msgstr "Queued"
+
+#: admin/partials/logs-page.php:32
+msgid "Approved"
+msgstr "Approved"
+
+#: admin/partials/logs-page.php:33
+msgid "Rejected"
+msgstr "Rejected"
+
+#: admin/partials/logs-page.php:34
+msgid "Spam"
+msgstr "Spam"
+
+#: admin/partials/logs-page.php:35
+msgid "Error"
+msgstr "Error"
+
+#: admin/partials/logs-page.php:50
+msgid "No records found."
+msgstr "No records found."
+
+#: admin/partials/logs-page.php:72
+msgid "Filter"
+msgstr "Filter"
+
+#: admin/partials/logs-page.php:73
+msgid "Clear"
+msgstr "Clear"
+
+#: admin/partials/logs-page.php:77
+msgid "Export Logs"
+msgstr "Export Logs"
+
+#: admin/partials/logs-page.php:79
+msgid "Download as CSV"
+msgstr "Download as CSV"
+
+#: includes/class-tcm-activator.php:77
+msgid "Every Minute"
+msgstr "Every Minute"
+
+#: includes/class-tcm-comment-handler.php:91
+msgid "Comment not found"
+msgstr "Comment not found"
+
+#: includes/class-tcm-comment-handler.php:291
+msgid "Yorum bulunamadı"
+msgstr "Comment not found"
+
+#: includes/class-tcm-comment-handler.php:297
+msgid "Geçersiz işlem"
+msgstr "Invalid action"
+
+#: includes/class-tcm-comment-handler.php:322
+msgid "✅ Yorum onaylandı"
+msgstr "✅ Comment approved"
+
+#: includes/class-tcm-comment-handler.php:324
+msgid "Onaylama başarısız"
+msgstr "Approval failed"
+
+#: includes/class-tcm-comment-handler.php:341
+msgid "❌ Yorum silindi"
+msgstr "❌ Comment deleted"
+
+#: includes/class-tcm-comment-handler.php:343
+msgid "Silme başarısız"
+msgstr "Deletion failed"
+
+#: includes/class-tcm-comment-handler.php:360
+msgid "🚫 Spam olarak işaretlendi"
+msgstr "🚫 Marked as spam"
+
+#: includes/class-tcm-comment-handler.php:362
+msgid "Spam işaretleme başarısız"
+msgstr "Spam marking failed"
+
+#: includes/class-tcm-webhook.php:48
+msgid "Bu işlem için yetkiniz yok"
+msgstr "You are not authorized to perform this action"
+
+#: includes/class-tcm-webhook.php:83
+msgid "Detaylı bildirimler gönderildi"
+msgstr "Detailed notifications sent"
+
+#: includes/class-tcm-webhook.php:100
+msgid "%s/%s comments %s"
+msgstr "%s/%s comments %s"
+
+#: includes/class-tm-webhook.php:103
+msgid "approved"
+msgstr "approved"
+
+#: includes/class-tcm-webhook.php:104
+msgid "deleted"
+msgstr "deleted"
+
+#: includes/class-tm-webhook.php:105
+msgid "marked as spam"
+msgstr "marked as spam"
+
+#: includes/class-tm-webhook.php:107
+msgid "processed"
+msgstr "processed"
+
+#: includes/class-tcm-webhook.php:125
+msgid "Toplu işlem tamamlandı"
+msgstr "Batch operation completed"
+
+#: includes/class-tcm-webhook.php:126
+msgid "İşlemi yapan"
+msgstr "Processed by"
+
+#: includes/class-tcm-logger.php:50
+msgid "none"
+msgstr "none"
+
+#: admin/partials/dashboard-widget.php:45
+msgid "Settings"
+msgstr "Settings"
+
+#: admin/partials/dashboard-widget.php:46
+msgid "Logs"
+msgstr "Logs"

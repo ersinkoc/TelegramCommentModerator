@@ -1,0 +1,206 @@
+/* TCM Admin Styles */
+.tcm-settings-page {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.tcm-settings-page .tcm-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    border-radius: 4px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.tcm-settings-page .tcm-card h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #1e8cbe;
+}
+
+.tcm-settings-page .tcm-card p {
+    color: #555d66;
+}
+
+.tcm-settings-page .tcm-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tcm-settings-page .tcm-status-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.tcm-settings-page .tcm-status-indicator.active {
+    background: #00a32a;
+    box-shadow: 0 0 0 4px rgba(0, 163, 42, 0.2);
+}
+
+.tcm-settings-page .tcm-status-indicator.inactive {
+    background: #d63638;
+    box-shadow: 0 0 0 4px rgba(214, 54, 56, 0.2);
+}
+
+.tcm-settings-page .tcm-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.tcm-settings-page .tcm-stat-card {
+    background: #f6f7f7;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+}
+
+.tcm-settings-page .tcm-stat-card .tcm-stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1e8cbe;
+}
+
+.tcm-settings-page .tcm-stat-card .tcm-stat-label {
+    color: #555d66;
+    margin-top: 5px;
+}
+
+.moderator-item {
+    margin-bottom: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.moderator-item input {
+    flex: 1;
+}
+
+.tcm-logs-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tcm-logs-table th,
+.tcm-logs-table td {
+    padding: 10px;
+    border: 1px solid #ccd0d4;
+    text-align: left;
+}
+
+.tcm-logs-table th {
+    background: #f6f7f7;
+    font-weight: 600;
+}
+
+.tcm-logs-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.tcm-logs-table .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.tcm-logs-table .badge-sent {
+    background: #e6f6e6;
+    color: #00a32a;
+}
+
+.tcm-logs-table .badge-approved {
+    background: #e6f6e6;
+    color: #00a32a;
+}
+
+.tcm-logs-table .badge-rejected {
+    background: #ffe6e6;
+    color: #d63638;
+}
+
+.tcm-logs-table .badge-spam {
+    background: #fff3e6;
+    color: #e67e22;
+}
+
+.tcm-logs-table .badge-error {
+    background: #ffe6e6;
+    color: #d63638;
+}
+
+.tcm-logs-table .badge-queued {
+    background: #e6f3ff;
+    color: #0073aa;
+}
+
+.tcm-filters {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.tcm-filters form {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.tcm-filters .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.tcm-filters label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.tcm-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.tcm-pagination .page-numbers {
+    display: flex;
+    gap: 5px;
+}
+
+.tcm-pagination .page-numbers a,
+.tcm-pagination .page-numbers span {
+    padding: 8px 12px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    text-decoration: none;
+    color: #0073aa;
+}
+
+.tcm-pagination .page-numbers a:hover {
+    background: #0073aa;
+    color: #fff;
+}
+
+.tcm-pagination .page-numbers span.current {
+    background: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+}
+
+@media (max-width: 782px) {
+    .tcm-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
